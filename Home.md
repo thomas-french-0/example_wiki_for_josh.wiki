@@ -1,6 +1,4 @@
 Welcome to the example_wiki_for_josh wiki!
 
-Look at our features:
+We have lots of cool tools:
 
-Feature 1
-Feature 2
